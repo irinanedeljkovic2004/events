@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+    <meta name="author" content="Irina Nedeljković"/>
+    <meta name="description" content="Discover upcoming concerts, music festivals, food fairs and outdoor events. Event Planner helps you find unforgettable experiences near you."/>
+    <meta name="keywords" content="events, festivals, concerts, music festivals, event planner, upcoming events, food festivals, outdoor events"/>
+    <title>Event Planner</title>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap"/>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined"/>
+    <link rel="stylesheet" type="text/css" href="assets/css/style.css"/>
+    <link rel="icon" type="image/x-icon" href="assets/images/favicon.ico"/>
+</head>
+<body>
+    <header>
+        <nav>
+        </nav>
+    </header>
+
+    <div id="banner">
+        <div>
+            <h1>Your Gateway to Festivals and Events</h1>
+            <p>From music festivals to local fairs, discover unforgettable experiences near you</p>
+        </div>
+    </div>
+
+    <main>
+
+        <div class="heading">
+            <h2>Upcoming Concerts in Italy</h2>
+        </div>
+
+        <div id="upcoming">
+        </div>
+
+        <div id="popular">
+            <div class="heading">
+                <h2>Popular Events</h2>
+            </div>
+        </div>
+
+
+        <div id="categories">
+            <div class="heading">
+                <h2>Categories</h2>
+            </div>
+        </div>
+
+        <div id="events">
+            <div class="heading">
+                <h2>Explore Events</h2>
+                <p>Find your next experience. Discover events happening around the world.</p>
+            </div>
+
+            <div id="eventsContent">
+            </div>
+
+            <a href="#" id="showMoreEvents">Show More</a>
+        </div>
+        <section id="suggest">
+        <div class="sectionHeader">
+            <h2>Suggest an Event</h2>
+            <p>Know about an exciting event that others shouldn't miss? Share it with us and help others discover new experiences, places and unforgettable moments.</p>
+        </div>
+
+        <form id="suggestForm">
+            <div class="formGroup">
+                <label for="eventName">Event Name</label>
+                <input type="text" id="eventName" name="eventName" placeholder="Enter event name"/>
+                <p class="errorMsg" id="eventNameError">Event name must start with a capital letter and have 3–50 characters.</p>
+            </div>
+
+            <div class="formRow">
+                <div class="formGroup">
+                    <label for="category">Category</label>
+                    <select id="category" name="category">
+                        
+                        <option value="Music">Music</option>
+                        <option value="Music Festival">Music Festival</option>
+                        <option value="Outdoor & Adventure">Outdoor & Adventure</option>
+                        <option value="Food & Drinks">Food & Drinks</option>
+                        <option value="Art & Culture">Art & Culture</option>
+                    </select>
+                    <p class="errorMsg" id="categoryError">Please select a category.</p>
+                </div>
+
+                <div class="formGroup">
+                    <label for="location">Location</label>
+                    <input type="text" id="location" name="location" placeholder="City, Country"/>
+                    <p class="errorMsg" id="locationError">Format: City, Country (e.g. Novi Sad, Serbia).</p>
+                </div>
+                </div>
+
+                <div class="formRow">
+                    <div class="formGroup">
+                        <label for="startDate">Start Date</label>
+                        <input type="date" id="startDate" name="startDate"/>
+                        <p class="errorMsg" id="startDateError">Start date cannot be in the past.</p>
+                    </div>
+
+                    <div class="formGroup">
+                        <label for="endDate">End Date</label>
+                        <input type="date" id="endDate" name="endDate"/>
+                        <p class="errorMsg" id="endDateError">End date must be the same as or after the start date.</p>
+                    </div>
+                </div>
+
+                <div class="formGroup">
+                    <label for="price">Ticket Price (€)</label>
+                    <input type="text" id="price" name="price" placeholder="Enter ticket price"/>
+                    <p class="errorMsg" id="priceError">Enter a valid price (e.g. 50 or 49.99).</p>
+                </div>
+
+                <div class="formGroup">
+                    <label for="description">Event Description</label>
+                    <textarea id="description" name="description" rows="5" placeholder="Tell us more about this event..."></textarea>
+                    <p class="errorMsg" id="descriptionError">Description must have at least 20 words.</p>
+                </div>
+
+                <div class="formGroup">
+                    <label for="email">Your Email</label>
+                    <input type="email" id="email" name="email" placeholder="Enter your email address"/>
+                    <p class="errorMsg" id="emailError">Format: irina@gmail.com or irina.nedeljkovic.13.23@ict.edu.rs</p>
+                </div>
+
+                <div class="formGroup checkboxGroup">
+                    <label for="terms">
+                        <input type="checkbox" id="terms" name="terms"/>
+                        I confirm that the event information is accurate
+                    </label>
+                    <p class="errorMsg" id="termsError">You must confirm before submitting.</p>
+                </div>
+
+                <button type="button" id="submitEvent">Submit Event</button>
+                <p id="formMsg"></p>
+            </form>
+        </section>
+
+        <section id="about">
+            <div class="aboutText">
+                <h2>Who We Are</h2>
+                <p>Event Planner started with a simple idea: finding great events should be easy. Too often, the best concerts, festivals and local gatherings are hidden across dozens of websites and social media pages.</p>
+                <p>We bring them together in one place, so you can spend less time searching and more time enjoying. From big international music festivals to small local food fairs, we help you discover what is happening around you.</p>
+            </div>
+            <div class="aboutImage">
+                <img src="assets/images/about.jpg" alt="Crowd at a music festival"/>
+            </div>
+        </section>
+
+        <section id="aboutValues">
+            <div class="heading">
+                <h2>What We Offer</h2>
+            </div>
+
+            <div class="valuesList" id="values">
+            </div>
+        </section>
+
+        <section id="aboutStats">
+        </section>
+
+        <section id="suggestBox">
+            <h2>Have an event in mind?</h2>
+            <p>Help others discover new experiences by sharing an event with our community.</p>
+            <a href="#suggest" class="suggestBtn">Suggest an Event</a>
+        </section>
+    </main>
+
+    <footer>
+    </footer>
+
+
+
+    <script src="https://code.jquery.com/jquery-4.0.0.min.js" integrity="sha256-OaVG6prZf4v69dPg6PhVattBXkcOWQB62pdZ3ORyrao=" crossorigin="anonymous"></script>
+    <script type="text/javascript" src="assets/js/main.js"></script>
+    
+</body>
+</html>
